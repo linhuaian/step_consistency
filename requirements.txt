@@ -1,0 +1,12 @@
+pyarrow==14.0.1
+numpy==1.24.4
+transformers==4.51.0
+numba
+llvmlite
+timm==0.9.12
+python-dotenv
+torch==2.5.0+cu121
+torchvision
+torchaudio
+accelerate
+flash-attn
